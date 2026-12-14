@@ -1,7 +1,7 @@
 packages:
   - "apps/sdkwork-codebox-pc"
   - "apps/sdkwork-codebox-pc/packages/*"
-  - "..\E;C:\Program Files\Git\sdkwork-space\sdkwork-utils\packages\sdkwork-utils-typescript\package.json"
+  - "../sdkwork-utils/packages/sdkwork-utils-typescript"
   - "../sdkwork-iam/apps/sdkwork-iam-common/packages/sdkwork-iam-contracts"
   - "../sdkwork-iam/apps/sdkwork-iam-common/packages/sdkwork-iam-runtime"
   - "../sdkwork-iam/apps/sdkwork-iam-common/packages/sdkwork-iam-sdk-ports"
@@ -25,6 +25,8 @@ packages:
   - "../sdkwork-sdk-commons/sdkwork-sdk-common-typescript"
   - "../sdkwork-utils/packages/sdkwork-utils-typescript"
   - "../sdkwork-app-topology"
+  - "../sdkwork-appbase/packages/common/foundation/sdkwork-appbase-component-core"
+  - "../sdkwork-iam/apps/sdkwork-iam-common/packages/sdkwork-iam-desktop-auth"
 
 catalog:
   react: ^19.2.8
