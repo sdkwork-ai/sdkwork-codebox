@@ -44,6 +44,8 @@ export default defineConfig(({ command, mode }) => {
     strictPort: true,
   },
   resolve: {
+    // React must resolve to one instance: a second copy makes every hook in it read a null dispatcher.
+    dedupe: ['react', 'react-dom'],
     alias: createWorkspaceAliases(__dirname),
   },
   clearScreen: false,
