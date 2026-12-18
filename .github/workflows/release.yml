@@ -137,7 +137,7 @@ jobs:
       - name: Setup pnpm
         uses: pnpm/action-setup@v2
         with:
-          version: 10.12.3
+          version: 12.29.0
           run_install: false
 
       - name: Get pnpm store directory

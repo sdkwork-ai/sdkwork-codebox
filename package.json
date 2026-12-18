@@ -125,10 +125,5 @@
     "zod": "^4.1.12",
     "@sdkwork/app-topology": "workspace:*"
   },
-  "packageManager": "pnpm@10.33.0",
-  "pnpm": {
-    "overrides": {
-      "@sdkwork/sdk-common": "workspace:*"
-    }
-  }
+  "packageManager": "pnpm@12.29.0"
 }
